@@ -1,5 +1,5 @@
 public class Admission2 {
-    public static void admission2(String[] args){
+    public static void main(String[] args){
         double temperature = 38.4;
         double weight = 64.5;
         char bloodType = 'B';
