@@ -1,6 +1,6 @@
 public class Admission {
     public static void admission (String[] arge) {
-        String patient = "Соколова Мария Игоревна";
+        String patient = "Соколова Мария Игоревна";//
         int age = 34;
         double temperature = 38.4;
         int pulse = 96;
