@@ -4,7 +4,7 @@ public class Admission2 {
         double weight = 64.5;
         char bloodType = 'B';
         long cardNumber = 78000000001L;
-        String Conscious = "да";
+        boolean Conscious = true;
 
         System.out.println("Температура: " + temperature);
         System.out.println("Вес: " + weight);
